@@ -1,0 +1,58 @@
+**index.html**
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenCart • Simple Grocery Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo">🥬</div>
+        <div>GreenCart</div>
+      </div>
+      <div class="spacer"></div>
+      <div class="search">
+        <span class="icon">🔎</span>
+        <input id="search" placeholder="Search items… (e.g., rice, milk)" autocomplete="off" />
+      </div>
+      <button id="toggleCart" class="cart-button">
+        <span>Cart</span>
+        <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Shop groceries</h2>
+      <div id="productGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <aside id="cart" class="cart">
+    <div class="head">
+      <strong>🧺 Your Cart</strong>
+      <div class="spacer"></div>
+      <button id="clearCart" class="iconbtn remove">Clear</button>
+      <button id="closeCart" class="iconbtn">✕</button>
+    </div>
+    <div id="cartItems" class="items"></div>
+    <div class="foot">
+      <div class="total"><span>Total</span> <strong id="cartTotal">₹0.00</strong></div>
+      <button class="checkout" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <footer>
+    <div>Demo only • No payments • Built with plain HTML, CSS & JavaScript.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+```
