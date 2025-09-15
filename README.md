@@ -29,9 +29,11 @@ Visit the live site here:
 
 ## 📷 Preview
 
-[![Grocery Shop Preview](https://github.com/user-attachments/assets/2a36dbf5-881f-4457-88ff-f6d32dcd8783)](https://sahawag.github.io/Grocery-Shop)
+<details>
+  <summary>Click to view screenshots</summary>
 
-[![Grocery Shop Preview](https://github.com/user-attachments/assets/1316ff67-8e92-48a0-b41a-f0fbd19ece61)](https://sahawag.github.io/Grocery-Shop)
+![Grocery Shop Preview](https://github.com/user-attachments/assets/2a36dbf5-881f-4457-88ff-f6d32dcd8783)
+![Grocery Shop Preview](https://github.com/user-attachments/assets/1316ff67-8e92-48a0-b41a-f0fbd19ece61)
 
-
+</details>
 
